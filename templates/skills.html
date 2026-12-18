@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Skills</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>My Technical Skills</h1>
+
+    {% for skill in skills %}
+        <p>{{ skill }}</p>
+    {% endfor %}
+
+</body>
+</html>

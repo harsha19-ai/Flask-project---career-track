@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CareerTrack</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>My Job Applications</h1>
+
+    {% for app in applications %}
+
+        <div>
+            <h2>{{ app.company }}</h2>
+
+            <p>{{ app.role }}</p>
+
+            {% if app.status == "Selected" %}
+                <p>Congratulations!</p>
+
+            {% elif app.status == "Pending" %}
+                <p>Waiting for response.</p>
+
+            {% else %}
+                <p>Keep trying!</p>
+
+            {% endif %}
+
+        </div>
+
+    {% endfor %}
+
+</body>
+</html>

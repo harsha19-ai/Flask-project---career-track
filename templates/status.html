@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Status</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+<h1>Application Status</h1>
+
+{% if status == "Selected" %}
+    <p>Congratulations! You are selected.</p>
+
+{% elif status == "Pending" %}
+    <p>Your application is under review.</p>
+
+{% else %}
+    <p>Better opportunities are waiting!</p>
+{% endif %}
+</div>
+</body>
+</html>
